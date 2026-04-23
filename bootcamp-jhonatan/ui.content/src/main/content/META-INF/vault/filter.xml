@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspaceFilter version="1.0">
+    <filter root="/conf/bootcamp-jhonatan" mode="merge"/>
+    <filter root="/content/bootcamp-jhonatan" mode="merge"/>
+    <filter root="/content/dam/bootcamp-jhonatan" mode="merge">
+        <exclude pattern="/content/dam/bootcamp-jhonatan(/.*)?"/>
+        <include pattern="/content/dam/bootcamp-jhonatan/jcr:content(/.*)?"/>
+    </filter>
+    <filter root="/content/dam/bootcamp-jhonatan/asset.jpg" mode="merge"/>
+    <filter root="/content/experience-fragments/bootcamp-jhonatan" mode="merge"/>
+</workspaceFilter>
